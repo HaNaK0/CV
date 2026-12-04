@@ -1,5 +1,5 @@
 CV-HampusHuledal.pdf : index.html style.css
-	weasyprint index.html CV_HampusHuledal.pdf
+	weasyprint index.html cv-hampushuledal.pdf
 
 clean :
-	rm -f CV_HampusHuledal.pdf
+	rm -f cv-hampushuledal.pdf
