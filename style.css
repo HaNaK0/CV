@@ -1,0 +1,39 @@
+@page {
+	size: a4 portrait;
+	margin: 1cm;
+}
+
+li {
+	font-size: 12px;
+}
+
+.container {
+	display: grid;
+	grid-template-areas: "sidebar main";
+	grid-template-columns: 220px auto;
+	height: 99vh;
+}
+
+.sidebar {
+	grid-area: sidebar;
+	background-color: gray;
+	padding: 10px;
+}
+
+.personal {
+	padding-inline-start: 0;
+	list-style-position: inside;
+}
+
+.main {
+	grid-area: main;
+	margin-left: 25px;
+}
+
+.main h1 {
+	margin-top: 80px;
+}
+
+.portrait {
+	width: 100%;
+}
