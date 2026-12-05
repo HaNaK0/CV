@@ -5,7 +5,6 @@
 
 li {
 	font-size: 12px;
-	list-style-image: url(icons/mail.svg);
 }
 
 .container {
@@ -21,9 +20,18 @@ li {
 	padding: 10px;
 }
 
+.sidebar h3 {
+	margin-top: 0px;
+	padding-top: 3px;
+}
+
+.icon {
+	height: 12px;
+}
+
 .personal {
 	padding-inline-start: 0;
-	list-style-position: inside;
+	list-style-type: none;
 }
 
 .main {
