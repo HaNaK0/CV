@@ -5,6 +5,7 @@
 
 li {
 	font-size: 12px;
+	list-style-image: url(icons/mail.svg);
 }
 
 .container {
