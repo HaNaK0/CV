@@ -26,6 +26,7 @@ p {
 	grid-area: sidebar;
 	background-color: gray;
 	padding: 10px;
+	border-right: solid 4px limegreen;
 }
 
 .sidebar h3 {
@@ -66,12 +67,25 @@ p {
 }
 
 .main h2 {
-	margin: 10px 0 5px;
+	margin: 15px 0 0;
 	padding: 0;
 }
 
 .main h3 {
 	margin: 10px 0 5px;
+	padding: 0;
+	font-size: 18px;
+}
+
+.main h4 {
+	margin: 0 0 5px;
+	padding: 0;
+	color: darkgray;
+	font-size: 16px;
+}
+
+.main p {
+	margin: 0 0 10px;
 	padding: 0;
 }
 
